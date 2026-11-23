@@ -9,6 +9,14 @@
       "activityImage": "octactivitysheet26.png"
     },
     {
+      "id": "2026-09-fall-praise",
+      "month": "September 2026",
+      "theme": "Fall Praise",
+      "verseReference": "Psalm 100:4 KJV",
+      "coloringImage": "images/kids-september-2026-coloring.png",
+      "activityImage": "images/kids-september-2026-activity.png"
+    },
+    {
       "id": "2026-08-praise-god",
       "month": "August 2026",
       "theme": "Praise God!",
