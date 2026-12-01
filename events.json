@@ -1,21 +1,106 @@
 {
   "featured": {
-    "title": "November at CMBC",
-    "start": "2026-11-01",
-    "location": "Campbell Memorial Baptist Church",
-    "summary": "Regular Sunday and Wednesday church life continues throughout November, with Veteran Night, Pizza Night, Thanksgiving community service, and Movie Night.",
-    "anchor": "#times"
+    "title": "Christmas at CMBC",
+    "start": "2026-12-03T19:00:00-05:00",
+    "durationMinutes": 90,
+    "location": "Montgomery, WV",
+    "summary": "Christmas events, BYF, and worship throughout December",
+    "anchor": "#featured-event"
   },
   "upcoming": [
-    {"title":"Veteran Night","start":"2026-11-11T18:25:00-05:00","anchor":"#byf"},
-    {"title":"Pizza Night — Sponsored by Pizza Hut Smithers","start":"2026-11-25T18:25:00-05:00","anchor":"#byf"},
-    {"title":"Thanksgiving Community Service","start":"2026-11-26T09:00:00-05:00","location":"Smithers Gateway Center, Smithers, WV","anchor":"#featured-event"},
-    {"title":"Movie Night","start":"2026-11-27T18:00:00-05:00","anchor":"#byf"}
+    {
+      "title": "Montgomery Christmas Parade",
+      "start": "2026-12-03T19:00:00-05:00",
+      "durationMinutes": 90,
+      "details": "7:00 PM • Lineup 6:15 PM • Santa and Mrs. Claus 5:30 PM • Montgomery, WV",
+      "anchor": "#featured-event",
+      "location": "Montgomery, WV"
+    },
+    {
+      "title": "Church Christmas Dinner",
+      "start": "2026-12-06T18:00:00-05:00",
+      "durationMinutes": 90,
+      "details": "6:00 PM • Glen Ferris Inn • Buffet • $20 per person",
+      "anchor": "#featured-event",
+      "location": "Glen Ferris Inn"
+    },
+    {
+      "title": "BYF Pizza Hut Fundraiser",
+      "start": "2026-12-08T17:00:00-05:00",
+      "durationMinutes": 90,
+      "details": "5:00 PM • Smithers Pizza Hut • Bring family and friends; purchase your own food to support BYF",
+      "anchor": "#featured-event",
+      "location": "Campbell Memorial Baptist Church"
+    },
+    {
+      "title": "Christmas Caroling",
+      "start": "2026-12-09T18:00:00-05:00",
+      "durationMinutes": 120,
+      "details": "6:00–8:00 PM • Meet at CMBC, then walk through town together",
+      "anchor": "#featured-event",
+      "location": "Campbell Memorial Baptist Church"
+    },
+    {
+      "title": "CMBC/BYF Christmas Play",
+      "start": "2026-12-20T19:00:00-05:00",
+      "durationMinutes": 90,
+      "details": "7:00 PM • At church • A family Christmas story told by our kids with music and Scripture",
+      "anchor": "#featured-event",
+      "location": "Campbell Memorial Baptist Church"
+    },
+    {
+      "title": "BYF Kids' Christmas Party",
+      "start": "2026-12-23T18:25:00-05:00",
+      "durationMinutes": 90,
+      "details": "Wednesday BYF • At church • Drop-off 6:20 PM, pickup 7:45 PM",
+      "anchor": "#byf",
+      "location": "Campbell Memorial Baptist Church"
+    },
+    {
+      "title": "BYF Pizza & Movie Night",
+      "start": "2026-12-30T18:25:00-05:00",
+      "durationMinutes": 90,
+      "details": "Same night • At church • Drop-off 6:20 PM, pickup 7:45 PM • Pizza Night sponsored by Smithers Pizza Hut",
+      "anchor": "#byf",
+      "location": "Campbell Memorial Baptist Church"
+    }
   ],
   "weekly": [
-    {"day":0,"hour":10,"minute":0,"durationMinutes":60,"title":"Sunday School","details":"Sunday • 10:00 AM","anchor":"#times"},
-    {"day":0,"hour":11,"minute":0,"durationMinutes":75,"title":"Morning Worship","details":"Sunday • 11:00 AM","anchor":"#times"},
-    {"day":3,"hour":18,"minute":25,"durationMinutes":80,"title":"BYF Youth Service","details":"Wednesday • 6:25–7:45 PM","anchor":"#byf"},
-    {"day":3,"hour":19,"minute":0,"durationMinutes":60,"title":"Adult Bible Study","details":"Wednesday • 7:00–8:00 PM","anchor":"#times"}
+    {
+      "day": 0,
+      "hour": 10,
+      "minute": 0,
+      "durationMinutes": 60,
+      "title": "Sunday School",
+      "details": "Every Sunday • 10:00 AM",
+      "anchor": "#times"
+    },
+    {
+      "day": 0,
+      "hour": 11,
+      "minute": 0,
+      "durationMinutes": 75,
+      "title": "Morning Worship",
+      "details": "Every Sunday • 11:00 AM • Kids Church during worship",
+      "anchor": "#times"
+    },
+    {
+      "day": 3,
+      "hour": 18,
+      "minute": 25,
+      "durationMinutes": 80,
+      "title": "BYF Youth Service",
+      "details": "Wednesday • 6:25–7:45 PM • Drop-off 6:20 PM",
+      "anchor": "#byf"
+    },
+    {
+      "day": 3,
+      "hour": 19,
+      "minute": 0,
+      "durationMinutes": 60,
+      "title": "Adult Bible Study",
+      "details": "Wednesday • 7:00–8:00 PM",
+      "anchor": "#times"
+    }
   ]
 }
