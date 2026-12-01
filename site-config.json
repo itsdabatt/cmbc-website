@@ -1,44 +1,182 @@
 {
-  "siteMode": "november-2026-normal",
+  "siteMode": "december-2026-christmas",
+  "headlineSub": "December at CMBC • Celebrate the Birth of Jesus • Christmas Events • Worship • BYF",
   "verseOfMonth": {
-    "month": "November 2026",
-    "reference": "Psalm 107:1 KJV",
-    "text": "O give thanks unto the LORD; for he is good: for his mercy endureth for ever."
+    "month": "December 2026",
+    "reference": "Luke 2:11 KJV",
+    "text": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord."
   },
   "featuredEvent": {
-    "title": "November at CMBC",
-    "dateLabel": "November 2026",
-    "start": "2026-11-01",
-    "timeLabel": "Sundays & Wednesdays",
+    "title": "Christmas at CMBC",
+    "dateLabel": "December 2026",
+    "start": "2026-12-01",
+    "timeLabel": "December Events & Weekly Worship",
     "location": "Campbell Memorial Baptist Church",
-    "summary": "Give thanks to God with us this November through worship, Bible study, BYF, fellowship, and community service.",
-    "anchor": "#times"
+    "summary": "Celebrate the birth of Jesus through worship, caroling, our kids' Christmas play, fellowship, and serving our community.",
+    "anchor": "#featured-event"
   },
   "upcoming": [
-    {"date":"November 11","icon":"🇺🇸","title":"Veteran Night","details":"Wednesday • Special November BYF night"},
-    {"date":"November 25","icon":"🍕","title":"Pizza Night","details":"Wednesday • BYF 6:25–7:45 PM • Sponsored by Pizza Hut in Smithers — bring a friend!"},
-    {"date":"November 26","icon":"🦃","title":"Thanksgiving Community Service","details":"Thursday • 9:00 AM • Smithers Gateway Center • Helping with Thanksgiving food distribution"},
-    {"date":"November 27","icon":"🎬","title":"Movie Night","details":"Friday • 6:00 PM • Popcorn & fellowship"}
+    {
+      "date": "Dec. 3",
+      "iso": "2026-12-03",
+      "icon": "🎄",
+      "title": "Montgomery Christmas Parade",
+      "details": "7:00 PM • Lineup 6:15 PM • Santa and Mrs. Claus 5:30 PM • Montgomery, WV",
+      "day": "Thursday",
+      "anchor": "#featured-event"
+    },
+    {
+      "date": "Dec. 6",
+      "iso": "2026-12-06",
+      "icon": "🍽️",
+      "title": "Church Christmas Dinner",
+      "details": "6:00 PM • Glen Ferris Inn • Buffet • $20 per person",
+      "day": "Sunday",
+      "anchor": "#featured-event"
+    },
+    {
+      "date": "Dec. 8",
+      "iso": "2026-12-08",
+      "icon": "🍕",
+      "title": "BYF Pizza Hut Fundraiser",
+      "details": "5:00 PM • Smithers Pizza Hut • Bring family and friends; purchase your own food to support BYF",
+      "day": "Tuesday",
+      "anchor": "#featured-event"
+    },
+    {
+      "date": "Dec. 9",
+      "iso": "2026-12-09",
+      "icon": "🎶",
+      "title": "Christmas Caroling",
+      "details": "6:00–8:00 PM • Meet at CMBC, then walk through town together",
+      "day": "Wednesday",
+      "anchor": "#featured-event"
+    },
+    {
+      "date": "Dec. 20",
+      "iso": "2026-12-20",
+      "icon": "🎭",
+      "title": "CMBC/BYF Christmas Play",
+      "details": "7:00 PM • At church • A family Christmas story told by our kids with music and Scripture",
+      "day": "Sunday",
+      "anchor": "#featured-event"
+    },
+    {
+      "date": "Dec. 23",
+      "iso": "2026-12-23",
+      "icon": "🎁",
+      "title": "BYF Kids' Christmas Party",
+      "details": "Wednesday BYF • At church • Drop-off 6:20 PM, pickup 7:45 PM",
+      "day": "Wednesday",
+      "anchor": "#byf"
+    },
+    {
+      "date": "Dec. 30",
+      "iso": "2026-12-30",
+      "icon": "🍕",
+      "title": "BYF Pizza & Movie Night",
+      "details": "Same night • At church • Drop-off 6:20 PM, pickup 7:45 PM • Pizza Night sponsored by Smithers Pizza Hut",
+      "day": "Wednesday",
+      "anchor": "#byf"
+    }
+  ],
+  "calendarEvents": [
+    {
+      "date": "2026-12-03",
+      "icon": "🎄",
+      "title": "Christmas Parade",
+      "details": "7:00 PM • Lineup 6:15 PM • Santa and Mrs. Claus 5:30 PM • Montgomery, WV"
+    },
+    {
+      "date": "2026-12-06",
+      "icon": "🍽️",
+      "title": "Christmas Dinner",
+      "details": "6:00 PM • Glen Ferris Inn • Buffet • $20 per person"
+    },
+    {
+      "date": "2026-12-08",
+      "icon": "🍕",
+      "title": "Pizza Hut Fundraiser",
+      "details": "5:00 PM • Smithers Pizza Hut • Bring family and friends; purchase your own food to support BYF"
+    },
+    {
+      "date": "2026-12-09",
+      "icon": "🎶",
+      "title": "Caroling",
+      "details": "6:00–8:00 PM • Meet at CMBC, then walk through town together"
+    },
+    {
+      "date": "2026-12-20",
+      "icon": "🎭",
+      "title": "Christmas Play",
+      "details": "7:00 PM • At church • A family Christmas story told by our kids with music and Scripture"
+    },
+    {
+      "date": "2026-12-23",
+      "icon": "🎁",
+      "title": "Kids' Christmas Party",
+      "details": "Wednesday BYF • At church • Drop-off 6:20 PM, pickup 7:45 PM"
+    },
+    {
+      "date": "2026-12-30",
+      "icon": "🍕",
+      "title": "Pizza & Movie Night",
+      "details": "Same night • At church • Drop-off 6:20 PM, pickup 7:45 PM • Pizza Night sponsored by Smithers Pizza Hut"
+    }
   ],
   "weekly": [
-    {"day":0,"hour":10,"minute":0,"durationMinutes":60,"title":"Sunday School","details":"Sunday • 10:00 AM","anchor":"#times"},
-    {"day":0,"hour":11,"minute":0,"durationMinutes":75,"title":"Morning Worship","details":"Sunday • 11:00 AM","anchor":"#times"},
-    {"day":3,"hour":18,"minute":25,"durationMinutes":80,"title":"BYF Youth Service","details":"Wednesday • 6:25–7:45 PM","anchor":"#byf"},
-    {"day":3,"hour":19,"minute":0,"durationMinutes":60,"title":"Adult Bible Study","details":"Wednesday • 7:00–8:00 PM","anchor":"#times"}
+    {
+      "day": 0,
+      "hour": 10,
+      "minute": 0,
+      "durationMinutes": 60,
+      "title": "Sunday School",
+      "details": "Every Sunday • 10:00 AM",
+      "anchor": "#times"
+    },
+    {
+      "day": 0,
+      "hour": 11,
+      "minute": 0,
+      "durationMinutes": 75,
+      "title": "Morning Worship",
+      "details": "Every Sunday • 11:00 AM • Kids Church during worship",
+      "anchor": "#times"
+    },
+    {
+      "day": 3,
+      "hour": 18,
+      "minute": 25,
+      "durationMinutes": 80,
+      "title": "BYF Youth Service",
+      "details": "Wednesday • 6:25–7:45 PM • Drop-off 6:20 PM",
+      "anchor": "#byf"
+    },
+    {
+      "day": 3,
+      "hour": 19,
+      "minute": 0,
+      "durationMinutes": 60,
+      "title": "Adult Bible Study",
+      "details": "Wednesday • 7:00–8:00 PM",
+      "anchor": "#times"
+    }
   ],
   "ticker": [
-    "🍂 NOVEMBER VERSE • Psalm 107:1 KJV • O give thanks unto the LORD; for he is good",
-    "⛪ Sunday School • Sundays 10:00 AM",
-    "🙌 Morning Worship • Sundays 11:00 AM",
+    "🎄 CHRISTMAS AT CMBC • December 2026 • Luke 2:11 KJV",
+    "⛪ Sunday Bible Study 10:00 AM • Morning Worship 11:00 AM",
     "🧒 Kids Church • During Morning Worship",
-    "🎉 BYF • Wednesdays 6:25–7:45 PM",
+    "🎉 BYF • Wednesdays 6:25–7:45 PM • Drop-off 6:20 PM",
     "📖 Adult Bible Study • Wednesdays 7:00–8:00 PM",
-    "🇺🇸 VETERAN NIGHT • Wednesday, November 11",
-    "🍕 PIZZA NIGHT • Wednesday, November 25 • Sponsored by Pizza Hut in Smithers",
-    "🍕 THANK YOU PIZZA HUT SMITHERS & MANAGER MANDY FLORES • Proud sponsor of every CMBC/BYF Pizza Night!",
-    "🦃 THANKSGIVING COMMUNITY SERVICE • Thursday, November 26 • 9:00 AM • Smithers Gateway Center",
-    "🎬 MOVIE NIGHT • Friday, November 27 • 6:00 PM",
-    "🙏 Prayer requests are always welcome",
-    "❤️ Real People • Real Faith • A Brighter Tomorrow"
+    "🎄 MONTGOMERY CHRISTMAS PARADE • Thursday, December 3 • 7 PM • Lineup 6:15",
+    "🍽️ CHURCH CHRISTMAS DINNER • Sunday, December 6 • 6 PM • Glen Ferris Inn • $20/person",
+    "🍕 BYF PIZZA HUT FUNDRAISER • Tuesday, December 8 • 5 PM",
+    "🎶 CHRISTMAS CAROLING • Wednesday, December 9 • 6–8 PM",
+    "🎭 CMBC KIDS CHRISTMAS PLAY • Sunday, December 20 • 7 PM",
+    "🎁 BYF KIDS CHRISTMAS PARTY • Wednesday, December 23",
+    "🍕🎬 PIZZA & MOVIE NIGHT • Wednesday, December 30 • BYF",
+    "🍕 THANK YOU SMITHERS PIZZA HUT & MANAGER MANDY FLORES",
+    "❤️ HELP US HELP KIDS • Sponsors, supplies, volunteers and partners welcome",
+    "🙏 Prayer requests are always welcome"
   ]
 }
