@@ -1,55 +1,52 @@
 {
-  "status": "DRAFT — not yet displayed on the public website",
+  "status": "PUBLISHED — live CMBC website December 2026",
   "month": "December 2026",
-  "lastUpdated": "2026-11-17",
-  "note": "Keep November 2026 live until the December calendar graphic and final times are supplied. Do not infer unconfirmed times or change Sunday worship schedule.",
+  "lastUpdated": "2026-11-30",
+  "note": "December 2026 content has replaced November; parade moved to Thursday Dec 3 per updated church report. Public third-party listings may still show Dec 4; follow organizer confirmation.",
   "events": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-03",
       "title": "Montgomery Christmas Parade",
       "time": "7:00 PM",
-      "details": "Lineup at 6:15 PM; CMBC/BYF float and outreach handouts",
-      "status": "planned"
+      "details": "7:00 PM • Lineup 6:15 PM • Santa and Mrs. Claus 5:30 PM • Montgomery, WV"
     },
     {
       "date": "2026-12-06",
-      "title": "CMBC Christmas Dinner",
+      "title": "Church Christmas Dinner",
       "time": "6:00 PM",
-      "venue": "Glen Ferris Inn",
-      "format": "Buffet style",
-      "pricePerPersonUSD": 20,
-      "status": "confirmed by user",
-      "note": "Replaces older tentative plan for dinner after morning service"
+      "details": "6:00 PM • Glen Ferris Inn • Buffet • $20 per person"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "BYF Pizza Hut Fundraiser",
+      "time": "5:00 PM",
+      "details": "5:00 PM • Smithers Pizza Hut • Bring family and friends; purchase your own food to support BYF"
     },
     {
       "date": "2026-12-09",
       "title": "Christmas Caroling",
-      "time": "6:00–8:00 PM",
-      "details": "Meet at church, walk through town",
-      "status": "planned"
+      "time": "6:00 PM",
+      "details": "6:00–8:00 PM • Meet at CMBC, then walk through town together"
     },
     {
       "date": "2026-12-20",
-      "title": "CMBC / BYF Christmas Play",
+      "title": "CMBC/BYF Christmas Play",
       "time": "7:00 PM",
-      "details": "Christmas family story and children's presentation at church",
-      "status": "planned"
+      "details": "7:00 PM • At church • A family Christmas story told by our kids with music and Scripture"
     },
     {
       "date": "2026-12-23",
-      "title": "Kids' Christmas Party",
-      "venue": "Campbell Memorial Baptist Church",
-      "time": null,
-      "status": "date and venue supplied by user; time pending"
+      "title": "BYF Kids' Christmas Party",
+      "time": "6:25 PM",
+      "details": "Wednesday BYF • At church • Drop-off 6:20 PM, pickup 7:45 PM"
     },
     {
       "date": "2026-12-30",
-      "title": "BYF Combined Pizza Night and Movie Night",
-      "venue": "Campbell Memorial Baptist Church",
-      "time": null,
-      "status": "date and combined activities supplied by user; time pending"
+      "title": "BYF Pizza & Movie Night",
+      "time": "6:25 PM",
+      "details": "Same night • At church • Drop-off 6:20 PM, pickup 7:45 PM • Pizza Night sponsored by Smithers Pizza Hut"
     }
   ],
   "noSeparateDecemberMovieNight": true,
-  "nextStep": "Attach the actual December church calendar graphic and verify outstanding details before publishing December content"
+  "nextStep": "Review changes with church and verify new December printables and live calendar."
 }
