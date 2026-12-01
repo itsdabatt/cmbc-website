@@ -1,6 +1,14 @@
 {
   "archive": [
     {
+      "id": "2026-11-give-thanks-to-god",
+      "month": "November 2026",
+      "theme": "Give Thanks to God!",
+      "verseReference": "Psalm 107:1 KJV",
+      "coloringImage": "images/novcolorpage.png",
+      "activityImage": "images/novactivity26.png"
+    },
+    {
       "id": "2026-10-light-of-the-world",
       "month": "October 2026",
       "theme": "Light of the World",
