@@ -15,7 +15,7 @@ h.innerHTML=`<div class="container">
       <small>📅 DECEMBER AT CAMPBELL MEMORIAL</small>
       <h3>You're Invited!</h3>
       <div class="sep-public-list">
-        <div><b>⛪ Every Sunday</b> Bible Study 10:00 AM • Morning Worship 11:00 AM • Kids Church during worship.</div>
+        <div><b>⛪ Every Sunday</b> Sunday School 10:00 AM • Morning Worship 11:00 AM • Kids Church during worship.</div>
         <div><b>🎉 Every Wednesday</b> BYF Youth 6:25–7:45 PM • 📖 Adult Bible Study 7:00–8:00 PM.</div>
         ${up.map(e=>`<div><b>${e.icon||'🎄'} ${e.date} • ${e.title}</b> ${e.details}</div>`).join('')}
       </div>
