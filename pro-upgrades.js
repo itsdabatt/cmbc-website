@@ -1,4 +1,4 @@
-/* CMBC live schedule display upgrade — normal weekly mode after Aug. 23 picnic */
+/* CMBC live schedule display — weekly services and special December events */
 (() => {
   const $ = s => document.querySelector(s);
   let schedule = null;
@@ -49,7 +49,7 @@
     const duration = Number(f.durationMinutes || 120) * 60000;
     const end = f.end ? new Date(f.end) : new Date(start.getTime() + duration);
     if (end <= now) return null;
-    return {...f,start,end,special:true,details:`${start.toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'})} • ${start.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})} • ${f.location || ''}`};
+    return {...f,start,end,special:true,details:f.details || `${start.toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'})} • ${start.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})} • ${f.location || ''}`};
   }
 
   function chooseLive() {
@@ -57,6 +57,7 @@
     const all = (schedule?.weekly || []).map(w => occurrence(w, now));
     const featured = featuredOccurrence(schedule?.featured, now);
     if (featured) all.push(featured);
+    (schedule?.upcoming || []).forEach(item => { const ev = featuredOccurrence(item, now); if (ev && (!featured || ev.start.getTime() !== featured.start.getTime())) all.push(ev); });
     const happening = all.filter(e => e.start <= now && e.end > now).sort((a,b) => b.start - a.start);
     if (happening.length) return {mode:'live', event:happening[0]};
     const upcoming = all.filter(e => e.start > now).sort((a,b) => a.start - b.start);
