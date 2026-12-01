@@ -13,8 +13,8 @@
 <div id="pages" class="pages"><div class="loading">Loading this month's Kids Corner pages…</div></div>
 <script>
 (async()=>{
- const fallback={month:'August 2026',coloringImage:'images/kidscornercolorpage1.png',activityImage:'images/kidscorneractivitypage1.png'};
- let c=fallback;try{const r=await fetch('kids-monthly.json?v='+Date.now(),{cache:'no-store'});if(r.ok)c={...fallback,...await r.json()}}catch(e){}
+ const fallback={"month":"December 2026","coloringImage":"images/deccolorsheet.png","activityImage":"images/decativitysheet.png"};
+ let c=fallback;try{const r=await fetch('kids-monthly.json?v='+Date.now(),{cache:'no-store'});if(r.ok){const monthly=await r.json();if(monthly.month===fallback.month)c={...fallback,...monthly};}}catch(e){}
  document.querySelector('#printTitle').textContent='🧒 CMBC KIDS CORNER • '+c.month;
  document.querySelector('#pages').innerHTML=`<section class="sheet color-page" aria-label="CMBC Kids Corner coloring page"><img src="${c.coloringImage}" alt="CMBC Kids Corner coloring page"></section><section class="sheet activity-page" aria-label="CMBC Kids Corner activity sheet"><img src="${c.activityImage}" alt="CMBC Kids Corner activity sheet"></section>`;
  const mode=new URLSearchParams(location.search).get('print');if(mode==='color')document.body.classList.add('mode-color');if(mode==='activity')document.body.classList.add('mode-activity');
