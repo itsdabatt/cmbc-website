@@ -1,38 +1,6 @@
 {
   "photos": [
     {
-      "album": "church-family",
-      "src": "https://drive.google.com/thumbnail?id=1bHlc8PJiHQpWnlpbscjb7GT35_GDyWzf&sz=w1600",
-      "sourceName": "IMG_2188.heic"
-    },
-    {
-      "album": "church-family",
-      "src": "https://drive.google.com/thumbnail?id=1SzFMenzX494WRGB535kTi7IkKKPTWlSG&sz=w1600",
-      "sourceName": "IMG_2199.heic"
-    },
-    {
-      "album": "church-family",
-      "src": "https://drive.google.com/thumbnail?id=1W-8sM1sIeBYDDP1k1Ids53-2qnMvvBrf&sz=w1600",
-      "sourceName": "IMG_2107.heic"
-    },
-    {
-      "album": "church-family",
-      "src": "https://drive.google.com/thumbnail?id=1MTGGZDHZnyVY4ls7ga7CSBzUuNrrNynu&sz=w1600",
-      "sourceName": "IMG_2192.heic"
-    },
-    {
-      "album": "special-events",
-      "src": "images/IMG_4836.jpg"
-    },
-    {
-      "album": "byf-youth",
-      "src": "images/258E2D95-A71F-4353-A4D1-2D9FC788833A.jpg"
-    },
-    {
-      "album": "special-events",
-      "src": "images/E19F1D95-7468-45B1-BB1D-2D92DDDB0E6E.jpg"
-    },
-    {
       "album": "worship",
       "src": "gallery/worship/IMG_3312.jpg"
     },
@@ -179,30 +147,6 @@
     {
       "album": "byf-youth",
       "src": "gallery/byf-youth/47E0EFD9-14A9-4F2D-8915-192F1E8F970A.jpg"
-    },
-    {
-      "album": "special-events",
-      "src": "IMG_3413.jpg"
-    },
-    {
-      "album": "special-events",
-      "src": "IMG_3415.jpg"
-    },
-    {
-      "album": "special-events",
-      "src": "IMG_3417.jpg"
-    },
-    {
-      "album": "special-events",
-      "src": "IMG_3420.jpg"
-    },
-    {
-      "album": "special-events",
-      "src": "IMG_3421.jpg"
-    },
-    {
-      "album": "special-events",
-      "src": "IMG_3424.jpg"
     }
   ]
 }
