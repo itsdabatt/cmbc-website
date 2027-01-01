@@ -1,6 +1,14 @@
 {
   "archive": [
     {
+      "id": "2026-12-christ-is-born",
+      "month": "December 2026",
+      "theme": "Jesus Is Born!",
+      "verseReference": "Luke 2:11 KJV",
+      "coloringImage": "images/deccolorsheet.png",
+      "activityImage": "images/decativitysheet.png"
+    },
+    {
       "id": "2026-11-give-thanks-to-god",
       "month": "November 2026",
       "theme": "Give Thanks to God!",

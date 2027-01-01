@@ -1,127 +1,67 @@
 {
-  "siteMode": "december-2026-christmas",
-  "headlineSub": "December at CMBC • Celebrate the Birth of Jesus • Christmas Events • Worship • BYF",
+  "siteMode": "january-2027",
+  "headlineSub": "January at CMBC • New Year, Growing in Faith • Worship • BYF • Kids & Community",
   "verseOfMonth": {
-    "month": "December 2026",
-    "reference": "Luke 2:11 KJV",
-    "text": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord."
+    "month": "January 2027",
+    "reference": "Proverbs 3:5 KJV",
+    "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding."
   },
   "featuredEvent": {
-    "title": "Christmas at CMBC",
-    "dateLabel": "December 2026",
-    "start": "2026-12-01",
-    "timeLabel": "December Events & Weekly Worship",
+    "title": "January at CMBC",
+    "dateLabel": "January 2027",
+    "start": "2027-01-01",
+    "timeLabel": "January Events & Weekly Worship",
     "location": "Campbell Memorial Baptist Church",
-    "summary": "Celebrate the birth of Jesus through worship, caroling, our kids' Christmas play, fellowship, and serving our community.",
+    "summary": "Start the new year growing in faith together through worship, BYF, Bible study, prayer and fellowship.",
     "anchor": "#featured-event"
   },
   "upcoming": [
     {
-      "date": "Dec. 3",
-      "iso": "2026-12-03",
-      "icon": "🎄",
-      "title": "Montgomery Christmas Parade",
-      "details": "7:00 PM • Lineup 6:15 PM • Santa and Mrs. Claus 5:30 PM • Montgomery, WV",
-      "day": "Thursday",
-      "anchor": "#featured-event"
-    },
-    {
-      "date": "Dec. 6",
-      "iso": "2026-12-06",
-      "icon": "🍽️",
-      "title": "Church Christmas Dinner",
-      "details": "6:00 PM • Glen Ferris Inn • Buffet • $20 per person",
-      "day": "Sunday",
-      "anchor": "#featured-event"
-    },
-    {
-      "date": "Dec. 8",
-      "iso": "2026-12-08",
-      "icon": "🍕",
-      "title": "BYF Pizza Hut Fundraiser",
-      "details": "5:00 PM • Smithers Pizza Hut • Bring family and friends; purchase your own food to support BYF",
-      "day": "Tuesday",
-      "anchor": "#featured-event"
-    },
-    {
-      "date": "Dec. 9",
-      "iso": "2026-12-09",
-      "icon": "🎶",
-      "title": "Christmas Caroling",
-      "details": "6:00–8:00 PM • Meet at CMBC, then walk through town together",
-      "day": "Wednesday",
-      "anchor": "#featured-event"
-    },
-    {
-      "date": "Dec. 20",
-      "iso": "2026-12-20",
-      "icon": "🎭",
-      "title": "CMBC/BYF Christmas Play",
-      "details": "7:00 PM • At church • A family Christmas story told by our kids with music and Scripture",
-      "day": "Sunday",
-      "anchor": "#featured-event"
-    },
-    {
-      "date": "Dec. 23",
-      "iso": "2026-12-23",
-      "icon": "🎁",
-      "title": "BYF Kids' Christmas Party",
-      "details": "Wednesday BYF • At church • Drop-off 6:20 PM, pickup 7:45 PM",
+      "date": "Jan. 6",
+      "iso": "2027-01-06",
+      "icon": "📋",
+      "title": "BYF Parent Packets",
+      "details": "Wednesday BYF • Parent packets go home. Please complete and return them.",
       "day": "Wednesday",
       "anchor": "#byf"
     },
     {
-      "date": "Dec. 30",
-      "iso": "2026-12-30",
+      "date": "Jan. 12",
+      "iso": "2027-01-12",
       "icon": "🍕",
+      "title": "Work at Pizza Hut Day (Tentative)",
+      "details": "Smithers Pizza Hut • Details and time to come.",
+      "day": "Tuesday",
+      "anchor": "#featured-event"
+    },
+    {
+      "date": "Jan. 27",
+      "iso": "2027-01-27",
+      "icon": "🍕🎬",
       "title": "BYF Pizza & Movie Night",
-      "details": "Same night • At church • Drop-off 6:20 PM, pickup 7:45 PM • Pizza Night sponsored by Smithers Pizza Hut",
+      "details": "6:30–7:45 PM • At church • Pizza sponsored by Smithers Pizza Hut",
       "day": "Wednesday",
       "anchor": "#byf"
     }
   ],
   "calendarEvents": [
     {
-      "date": "2026-12-03",
-      "icon": "🎄",
-      "title": "Christmas Parade",
-      "details": "7:00 PM • Lineup 6:15 PM • Santa and Mrs. Claus 5:30 PM • Montgomery, WV"
+      "date": "2027-01-06",
+      "icon": "📋",
+      "title": "BYF Parent Packets",
+      "details": "Wednesday BYF • Parent packets go home. Please complete and return them."
     },
     {
-      "date": "2026-12-06",
-      "icon": "🍽️",
-      "title": "Christmas Dinner",
-      "details": "6:00 PM • Glen Ferris Inn • Buffet • $20 per person"
-    },
-    {
-      "date": "2026-12-08",
+      "date": "2027-01-12",
       "icon": "🍕",
-      "title": "Pizza Hut Fundraiser",
-      "details": "5:00 PM • Smithers Pizza Hut • Bring family and friends; purchase your own food to support BYF"
+      "title": "Work at Pizza Hut Day (Tentative)",
+      "details": "Smithers Pizza Hut • Details and time to come."
     },
     {
-      "date": "2026-12-09",
-      "icon": "🎶",
-      "title": "Caroling",
-      "details": "6:00–8:00 PM • Meet at CMBC, then walk through town together"
-    },
-    {
-      "date": "2026-12-20",
-      "icon": "🎭",
-      "title": "Christmas Play",
-      "details": "7:00 PM • At church • A family Christmas story told by our kids with music and Scripture"
-    },
-    {
-      "date": "2026-12-23",
-      "icon": "🎁",
-      "title": "Kids' Christmas Party",
-      "details": "Wednesday BYF • At church • Drop-off 6:20 PM, pickup 7:45 PM"
-    },
-    {
-      "date": "2026-12-30",
-      "icon": "🍕",
-      "title": "Pizza & Movie Night",
-      "details": "Same night • At church • Drop-off 6:20 PM, pickup 7:45 PM • Pizza Night sponsored by Smithers Pizza Hut"
+      "date": "2027-01-27",
+      "icon": "🍕🎬",
+      "title": "BYF Pizza & Movie Night",
+      "details": "6:30–7:45 PM • At church • Pizza sponsored by Smithers Pizza Hut"
     }
   ],
   "weekly": [
@@ -146,10 +86,10 @@
     {
       "day": 3,
       "hour": 18,
-      "minute": 25,
-      "durationMinutes": 80,
+      "minute": 30,
+      "durationMinutes": 75,
       "title": "BYF Youth Service",
-      "details": "Wednesday • 6:25–7:45 PM • Drop-off 6:20 PM",
+      "details": "Wednesday • 6:30–7:45 PM • Drop-off 6:20 PM",
       "anchor": "#byf"
     },
     {
@@ -163,20 +103,20 @@
     }
   ],
   "ticker": [
-    "🎄 CHRISTMAS AT CMBC • December 2026 • Luke 2:11 KJV",
-    "⛪ Sunday School 10:00 AM • Morning Worship 11:00 AM",
+    "❄️ JANUARY 2027 AT CMBC • New Year, Growing in Faith",
+    "⛪ Sunday School 10 AM • Morning Worship 11 AM",
     "🧒 Kids Church • During Morning Worship",
-    "🎉 BYF • Wednesdays 6:25–7:45 PM • Drop-off 6:20 PM",
+    "🎉 BYF • Wednesdays 6:30–7:45 PM • Drop-off 6:20 PM",
     "📖 Adult Bible Study • Wednesdays 7:00–8:00 PM",
-    "🎄 MONTGOMERY CHRISTMAS PARADE • Thursday, December 3 • 7 PM • Lineup 6:15",
-    "🍽️ CHURCH CHRISTMAS DINNER • Sunday, December 6 • 6 PM • Glen Ferris Inn • $20/person",
-    "🍕 BYF PIZZA HUT FUNDRAISER • Tuesday, December 8 • 5 PM",
-    "🎶 CHRISTMAS CAROLING • Wednesday, December 9 • 6–8 PM",
-    "🎭 CMBC KIDS CHRISTMAS PLAY • Sunday, December 20 • 7 PM",
-    "🎁 BYF KIDS CHRISTMAS PARTY • Wednesday, December 23",
-    "🍕🎬 PIZZA & MOVIE NIGHT • Wednesday, December 30 • BYF",
+    "📋 JANUARY 6 • BYF parent packets go home • Please complete and return",
+    "🍕 JANUARY 12 • Work at Pizza Hut Day • Tentative • Details to come",
+    "🍕🎬 JANUARY 27 • BYF Pizza & Movie Night • 6:30 PM",
+    "📖 BOOK OF THE MONTH • Proverbs • MEMORY VERSE • Proverbs 3:5 KJV",
+    "🎨 January Kids Corner • New coloring and activity pages",
     "🍕 THANK YOU SMITHERS PIZZA HUT & MANAGER MANDY FLORES",
-    "❤️ HELP US HELP KIDS • Sponsors, supplies, volunteers and partners welcome",
+    "❤️ Donate to CMBC BYF Kids • Help Us Help Kids",
     "🙏 Prayer requests are always welcome"
-  ]
+  ],
+  "month": "January 2027",
+  "calendarImage": "images/jan27calendar.webp"
 }
